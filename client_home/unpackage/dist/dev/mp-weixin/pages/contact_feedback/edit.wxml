@@ -1,0 +1,131 @@
+<view class="diy_edit page_contact_feedback data-v-88c51c56" id="contact_feedback_edit">
+  <view class="warp data-v-88c51c56">
+    <view class="container data-v-88c51c56">
+      <view class="row data-v-88c51c56">
+        <block wx:if="{{$root.m0}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">注册用户:</text></view>
+            <view class="diy_field diy_down diy_text_row diy_select_flex data-v-88c51c56">
+              <block wx:if="{{$root.m1}}">
+                <uni-data-select bind:input="__e" vue-id="3a71c33a-1" id="form_registered_users" localdata="{{list_user_registered_users}}" clear="{{!disabledObj['registered_users_isDisabled']}}" disabled="{{disabledObj['registered_users_isDisabled']}}" value="{{form['registered_users']}}" data-event-opts="{{[['^input',[['__set_model',['$0','registered_users','$event',[]],['form']]]]]}}" class="data-v-88c51c56" bind:__l="__l"></uni-data-select>
+              </block>
+              <block wx:else>
+                <block wx:if="{{$root.m2}}"><text class="data-v-88c51c56">{{form['registered_users']}}</text></block>
+              </block>
+            </view>
+          </view>
+        </block>
+        <block wx:if="{{$root.m3}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">用户姓名:</text></view>
+            <view class="diy_field diy_text diy_text_row data-v-88c51c56">
+              <block wx:if="{{$root.m4}}"><input type="text" id="form_user_name" placeholder="请输入用户姓名" disabled="{{disabledObj['user_name_isDisabled']}}" data-event-opts="{{[['input',[['__set_model',['$0','user_name','$event',[]],['form']]]]]}}" value="{{form['user_name']}}" bindinput="__e" class="data-v-88c51c56" /></block>
+              <block wx:else>
+                <block wx:if="{{$root.m5}}"><text class="data-v-88c51c56">{{form['user_name']}}</text></block>
+              </block>
+            </view>
+          </view>
+        </block>
+        <block wx:if="{{$root.m6}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">手机号码:</text></view>
+            <view class="diy_field diy_text diy_text_row data-v-88c51c56">
+              <block wx:if="{{$root.m7}}"><input type="text" id="form_mobile_phone_number" placeholder="请输入手机号码" disabled="{{disabledObj['mobile_phone_number_isDisabled']}}" data-event-opts="{{[['input',[['__set_model',['$0','mobile_phone_number','$event',[]],['form']]]]]}}" value="{{form['mobile_phone_number']}}" bindinput="__e" class="data-v-88c51c56" /></block>
+              <block wx:else>
+                <block wx:if="{{$root.m8}}"><text class="data-v-88c51c56">{{form['mobile_phone_number']}}</text></block>
+              </block>
+            </view>
+          </view>
+        </block>
+        <block wx:if="{{$root.m9}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">反馈时间:</text></view>
+            <view class="diy_field diy_datetime diy_text_row data-v-88c51c56">
+              <block wx:if="{{$root.m10}}">
+                <uni-datetime-picker bind:input="__e" vue-id="3a71c33a-2" disabled="{{disabledObj['feedback_time_isDisabled']}}" type="datetime" id="form_feedback_time" placeholder="请输入反馈时间" value="{{form['feedback_time']}}" data-event-opts="{{[['^input',[['__set_model',['$0','feedback_time','$event',[]],['form']]]]]}}" class="data-v-88c51c56" bind:__l="__l"></uni-datetime-picker>
+              </block>
+              <block wx:else>
+                <block wx:if="{{$root.m11}}"><text class="data-v-88c51c56">{{form['feedback_time']}}</text></block>
+              </block>
+            </view>
+          </view>
+        </block>
+        <block wx:if="{{$root.m12}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">反馈类型:</text></view>
+            <view class="diy_field diy_down diy_text_row diy_select_flex data-v-88c51c56">
+              <block wx:if="{{$root.m13}}">
+                <uni-data-select bind:input="__e" vue-id="3a71c33a-3" id="form_feedback_type" localdata="{{list_feedback_type}}" value="{{form['feedback_type']}}" data-event-opts="{{[['^input',[['__set_model',['$0','feedback_type','$event',[]],['form']]]]]}}" class="data-v-88c51c56" bind:__l="__l"></uni-data-select>
+              </block>
+              <block wx:else>
+                <block wx:if="{{$root.m14}}"><text class="data-v-88c51c56">{{form['feedback_type']}}</text></block>
+              </block>
+            </view>
+          </view>
+        </block>
+        <block wx:if="{{$root.m15}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">上传图片:</text></view>
+            <block wx:if="{{$root.m16}}">
+              <view class="diy_field diy_img diy_text_row data-v-88c51c56">
+                <block wx:if="{{disabledObj['upload_images_isDisabled']}}">
+                  <image src="{{$root.m17}}" class="data-v-88c51c56"></image>
+                </block>
+                <block wx:if="{{!disabledObj['upload_images_isDisabled']}}">
+                  <image src="{{$root.m18}}" data-event-opts="{{[['tap',[['change_img',['upload_images']]]]]}}" bindtap="__e" class="data-v-88c51c56"></image>
+                </block>
+              </view>
+            </block>
+            <block wx:else>
+              <block wx:if="{{$root.m19}}">
+                <view class="diy_field diy_img diy_text_row data-v-88c51c56">
+                  <block wx:if="{{disabledObj['upload_images_isDisabled']}}">
+                    <view class="btn_add_img data-v-88c51c56"><text class="data-v-88c51c56">+</text></view>
+                  </block>
+                  <block wx:if="{{!disabledObj['upload_images_isDisabled']}}">
+                    <view data-event-opts="{{[['tap',[['change_img',['upload_images']]]]]}}" class="btn_add_img diy_text_row data-v-88c51c56" bindtap="__e"><text class="data-v-88c51c56">+</text></view>
+                  </block>
+                </view>
+              </block>
+              <block wx:else>
+                <block wx:if="{{$root.m20}}">
+                  <view class="diy_field diy_img diy_text_row data-v-88c51c56">
+                    <image src="{{$root.m21}}" class="data-v-88c51c56"></image>
+                  </view>
+                </block>
+              </block>
+            </block>
+            <uni-icons class="forward data-v-88c51c56" style="display:none;" vue-id="3a71c33a-4" type="forward" id="form_img_upload_images" bind:__l="__l"></uni-icons>
+          </view>
+        </block>
+        <block wx:if="{{$root.m22}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">反馈内容:</text></view>
+            <view class="diy_field diy_desc diy_text_row data-v-88c51c56">
+              <block wx:if="{{$root.m23}}"><textarea id="form_feedback_content" disabled="{{disabledObj['feedback_content_isDisabled']}}" data-event-opts="{{[['input',[['__set_model',['$0','feedback_content','$event',[]],['form']]]]]}}" value="{{form['feedback_content']}}" bindinput="__e" class="data-v-88c51c56"></textarea></block>
+              <block wx:else>
+                <block wx:if="{{$root.m24}}"><text class="data-v-88c51c56">{{form['feedback_content']}}</text></block>
+              </block>
+            </view>
+          </view>
+        </block>
+        <block wx:if="{{$root.m25}}">
+          <view class="col-12 col-md-6 row-item data-v-88c51c56">
+            <view class="diy_title diy_text_row data-v-88c51c56"><text class="data-v-88c51c56">回复内容:</text></view>
+            <view class="diy_field diy_desc diy_text_row data-v-88c51c56">
+              <block wx:if="{{$root.m26}}"><textarea id="form_reply_content" disabled="{{disabledObj['reply_content_isDisabled']}}" data-event-opts="{{[['input',[['__set_model',['$0','reply_content','$event',[]],['form']]]]]}}" value="{{form['reply_content']}}" bindinput="__e" class="data-v-88c51c56"></textarea></block>
+              <block wx:else>
+                <block wx:if="{{$root.m27}}"><text class="data-v-88c51c56">{{form['reply_content']}}</text></block>
+              </block>
+            </view>
+          </view>
+        </block>
+      </view>
+      <view class="row data-v-88c51c56">
+        <view class="col-12 data-v-88c51c56">
+          <view class="btn_box data-v-88c51c56"><button data-event-opts="{{[['tap',[['submit']]]]}}" class="btn_submit primary_btn data-v-88c51c56" bindtap="__e">提交</button></view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
